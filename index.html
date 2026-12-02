@@ -186,11 +186,6 @@ p{margin:0}
 .legend{list-style:none; margin:.9rem 0 0; padding:0; display:flex; flex-wrap:wrap; gap:.35rem 1rem; font-size:.82rem; color:var(--ink-2)}
 .legend li{display:inline-flex; align-items:center; gap:.4rem}
 
-.why{
-  margin-top:1rem; background:var(--purple-soft); border-radius:12px; padding:1rem 1.1rem;
-  display:grid; gap:.4rem;
-}
-.why p{max-width:66ch}
 
 /* Day */
 .day-head{display:grid; gap:.45rem; padding-bottom:1rem; border-bottom:1px solid var(--rule)}
@@ -228,8 +223,6 @@ p{margin:0}
 }
 .photo{margin:.15rem 0 0; display:grid; gap:.3rem; max-width:560px}
 .photo img{display:block; width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; border-radius:12px; background:var(--chip)}
-.photo figcaption{font-size:.72rem; color:var(--ink-2)}
-.photo figcaption a{color:inherit}
 .meta{display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .7rem; font-size:.8rem}
 .tag{
   display:inline-flex; align-items:center; gap:.38rem; font-weight:600; letter-spacing:.01em;
@@ -278,9 +271,6 @@ tbody tr:last-child td{border-bottom:0}
 tfoot td{border-top:2px solid var(--ink-2); border-bottom:0; font-weight:700}
 tfoot td:last-child{font-family:var(--f-display); font-size:1.05rem; background:var(--yellow-soft)}
 .fine{font-size:.88rem; color:var(--ink-2); margin-top:.75rem; max-width:68ch}
-.save{margin:1.25rem 0 0; padding:0; list-style:none; display:grid; gap:.6rem}
-.save li{display:grid; grid-template-columns:1.4rem minmax(0, 1fr); gap:.4rem}
-.save li::before{content:"₱"; font-weight:700; color:var(--green)}
 
 /* Swaps */
 .swaps{display:grid; margin-top:.5rem}
@@ -297,11 +287,10 @@ tfoot td:last-child{font-family:var(--f-display); font-size:1.05rem; background:
 .pack label{cursor:pointer}
 .pack input:checked + label{color:var(--ink-2); text-decoration:line-through; text-decoration-thickness:1px}
 
-/* Checks + sign-off */
-.checks{margin:1rem 0 0; padding-left:1.2rem; display:grid; gap:.55rem}
-.checks li{max-width:66ch}
+/* Sign-off */
 .signoff{display:grid; gap:.2rem; padding-top:1.5rem; border-top:1px solid var(--rule)}
 .signoff p:first-child{font-family:var(--f-display); font-weight:700; font-size:1.5rem}
+.credits{margin-top:.6rem; font-size:.8rem}
 </style>
 </head>
 <body>
@@ -312,9 +301,9 @@ tfoot td:last-child{font-family:var(--f-display); font-size:1.05rem; background:
     <h1>Holiday <span class="hl">Lakwatsa</span></h1>
     <p class="lede">Lyca, Carla, here's our plan! Three days of museums, waterfalls, a hot-spring soak and good coffee, all on a budget. You'll both stay at our place in Alabang, and we'll go out on day trips by bus, jeep, tricycle and LRT. Tap a place's name to read about it, or Map for directions.</p>
     <div class="strip">
-      <img src="img/taytay-falls.jpg" alt="Taytay Falls in Majayjay, Laguna" width="960" height="720" title="Photo: mollyboy, CC BY 2.0">
-      <img src="img/nm-fine-arts.jpg" alt="The National Museum of Fine Arts in Manila at golden hour" width="960" height="637" title="Photo: PhiliptheNumber1, CC BY 4.0">
-      <img src="img/manila-bay.jpg" alt="Sunset over Manila Bay" width="960" height="640" title="Photo: GRMondala, CC BY-SA 4.0">
+      <img src="img/taytay-falls.jpg" alt="Taytay Falls in Majayjay, Laguna" width="960" height="720">
+      <img src="img/nm-fine-arts.jpg" alt="The National Museum of Fine Arts in Manila at golden hour" width="960" height="637">
+      <img src="img/manila-bay.jpg" alt="Sunset over Manila Bay" width="960" height="640">
     </div>
     <dl class="facts">
       <div><dt>Budget each</dt><dd>about ₱2,600–4,900</dd></div>
@@ -394,11 +383,6 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
       <li class="k-food"><span class="dot"></span>Cafés and food</li>
       <li class="k-transit"><span class="dot"></span>Getting there</li>
     </ul>
-    <div class="why">
-      <h3>Why the days are in this order</h3>
-      <p>Lyca's trip from Bataan passes through Manila both ways, so Tuesday is our Manila day, and it ends a short LRT ride from the Bataan buses in Pasay.</p>
-      <p>The Rizal Shrine closes on Mondays, so we see it on Sunday with the hot springs, an easy hour from Alabang after Lyca's long bus ride on Saturday. Waterfalls don't close, so Monday is falls day, and a weekday is calmer at the falls than a Sunday.</p>
-    </div>
   </section>
 
   <section id="dec26" aria-labelledby="h-dec26">
@@ -455,7 +439,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">9:00 am</p>
         <div class="what">
           <h3><a href="https://en.wikipedia.org/wiki/Rizal_Shrine_(Calamba)" target="_blank" rel="noopener">Rizal Shrine, Calamba</a></h3>
-          <figure class="photo"><img src="img/rizal-shrine.jpg" alt="The Rizal Shrine in Calamba, a two-storey house with a garden and a statue of young Rizal and his dog" width="960" height="637" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Rizal_Shrine_Outdoor_(Calamba,_Laguna).jpg" target="_blank" rel="noopener">Tsambaproductions</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/rizal-shrine.jpg" alt="The Rizal Shrine in Calamba, a two-storey house with a garden and a statue of young Rizal and his dog" width="960" height="637" loading="lazy" decoding="async"></figure>
           <p>This is a rebuilt version of the house where José Rizal was born on 19 June 1861. The rooms tell his family's story, and there are more exhibits in the garden. It's free (donations welcome) and open Tuesday to Sunday, about 8 am to 4 pm. Nearby you'll see the church where he was baptized and the giant clay jar at the plaza, a nod to the town's name (kalan plus banga).</p>
           <p class="meta"><span class="tag">Museum · Free</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Rizal+Shrine+Calamba+Laguna" target="_blank" rel="noopener">Map</a></p>
         </div>
@@ -464,7 +448,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">10:30 am</p>
         <div class="what">
           <h3>Pansol hot springs</h3>
-          <figure class="photo"><img src="img/pansol.jpg" alt="A public hot-spring pool in Pansol, Calamba" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Pansoljf8615_08.JPG" target="_blank" rel="noopener">Ramon FVelasquez</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/pansol.jpg" alt="A public hot-spring pool in Pansol, Calamba" width="960" height="720" loading="lazy" decoding="async"></figure>
           <p>A 15–20 minute jeep ride toward Los Baños. Pansol is lined with hot-spring resorts, but over the holidays many rent the whole place to one group, and Sundays are the busiest. I'll call ahead for a resort with per-person day passes. We soak until early afternoon and have lunch there.</p>
           <p class="meta"><span class="tag">Hot spring · ₱150–450</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Pansol+hot+spring+resort+Calamba" target="_blank" rel="noopener">Map</a></p>
         </div>
@@ -473,7 +457,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">2:30 pm</p>
         <div class="what">
           <h3>Coffee in Los Baños</h3>
-          <figure class="photo"><img src="img/uplb.jpg" alt="The UP Los Baños sign at the university gate" width="960" height="680" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:University_of_the_Philippines_at_Los_Banos-Gate.jpg" target="_blank" rel="noopener">Julia Sumangil</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/uplb.jpg" alt="The UP Los Baños sign at the university gate" width="960" height="680" loading="lazy" decoding="async"></figure>
           <p>Los Baños is a university town, so cafés are cheap. We can try <a href="https://www.google.com/maps/search/?api=1&amp;query=Common+Grounds+Los+Banos" target="_blank" rel="noopener">Common-Grounds</a> near the UPLB gate or <a href="https://www.google.com/maps/search/?api=1&amp;query=Cafe+Antonio+Los+Banos" target="_blank" rel="noopener">Cafe Antonio</a> on the highway in Maahas, then walk off the merienda on the leafy <a href="https://en.wikipedia.org/wiki/University_of_the_Philippines_Los_Ba%C3%B1os" target="_blank" rel="noopener">UP Los Baños</a> campus, which is free.</p>
           <p class="meta"><span class="tag">Café · ₱100–200</span></p>
         </div>
@@ -537,7 +521,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">9:00 am</p>
         <div class="what">
           <h3>Taytay Falls, Majayjay</h3>
-          <figure class="photo"><img src="img/taytay-falls.jpg" alt="Taytay Falls pouring into a green, rocky pool" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Taytay_falls_Majayjay.jpg" target="_blank" rel="noopener">mollyboy</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/taytay-falls.jpg" alt="Taytay Falls pouring into a green, rocky pool" width="960" height="720" loading="lazy" decoding="async"></figure>
           <p>A tricycle from town is about ₱80 for the trip. Entrance is ₱30 plus a ₱20 environmental fee, cash only. A short walk takes us to a tall falls with a cold, clear pool you can swim in. We'll stay 1½–2 hours and agree on a pickup time with the driver.</p>
           <p class="meta"><span class="tag">Falls · ₱50</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Taytay+Falls+Majayjay+Laguna" target="_blank" rel="noopener">Map</a></p>
         </div>
@@ -546,7 +530,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">11:15 am</p>
         <div class="what">
           <h3><a href="https://en.wikipedia.org/wiki/Saint_Gregory_the_Great_Parish_Church_(Majayjay)" target="_blank" rel="noopener">Majayjay church</a></h3>
-          <figure class="photo"><img src="img/majayjay-church.jpg" alt="The stone façade of the Majayjay church" width="960" height="723" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Majayjay_Church,_Laguna,_Jul_2024.jpg" target="_blank" rel="noopener">Ralff Nestor Nacor</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/majayjay-church.jpg" alt="The stone façade of the Majayjay church" width="960" height="723" loading="lazy" decoding="async"></figure>
           <p>A quick stop at the huge Spanish-era stone church in the town center.</p>
           <p class="meta"><span class="tag">Sight · Free</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Majayjay+Church+Laguna" target="_blank" rel="noopener">Map</a></p>
         </div>
@@ -555,7 +539,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">12:00 pm</p>
         <div class="what">
           <h3>Lunch, coffee and slippers in <a href="https://en.wikipedia.org/wiki/Liliw" target="_blank" rel="noopener">Liliw</a></h3>
-          <figure class="photo"><img src="img/liliw-church.jpg" alt="The red-brick church of Liliw, Laguna" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Liliw,LagunaChurchjf6052_07.JPG" target="_blank" rel="noopener">Ramon FVelasquez</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/liliw-church.jpg" alt="The red-brick church of Liliw, Laguna" width="960" height="720" loading="lazy" decoding="async"></figure>
           <p>Liliw is the next town over by jeep or tricycle. It's the slipper town, with a whole street of handmade tsinelas at low prices, and its <a href="https://en.wikipedia.org/wiki/Saint_John_the_Baptist_Parish_Church_(Liliw)" target="_blank" rel="noopener">red-brick church</a> is worth a photo. For coffee, <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Brew+Liliw+Laguna" target="_blank" rel="noopener">The Brew</a> on Gatayaw Street is known for its Spanish latte with ensaymada or cinnamon rolls, and <a href="https://www.google.com/maps/search/?api=1&amp;query=Hombre+Brew+Liliw" target="_blank" rel="noopener">Hombre Brew</a> is a walk-up café in an old house on J.P. Rizal Street.</p>
           <p class="meta"><span class="tag">Food and café · ₱250–450</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Liliw+Laguna" target="_blank" rel="noopener">Map</a></p>
         </div>
@@ -564,7 +548,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">2:15 pm</p>
         <div class="what">
           <h3><a href="https://en.wikipedia.org/wiki/Lake_Sampaloc" target="_blank" rel="noopener">Sampaloc Lake, San Pablo</a></h3>
-          <figure class="photo"><img src="img/sampaloc-lake.jpg" alt="The boardwalk along Sampaloc Lake with Mt. Banahaw in the distance" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Sampaloc_Lake_boardwalk_with_Mount_Banahaw_view_(San_Pablo,_Laguna;_10-08-2022).jpg" target="_blank" rel="noopener">Patrickroque01</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/sampaloc-lake.jpg" alt="The boardwalk along Sampaloc Lake with Mt. Banahaw in the distance" width="960" height="720" loading="lazy" decoding="async"></figure>
           <p>A jeep to San Pablo takes about 30–45 minutes. Sampaloc is the biggest of San Pablo's seven crater lakes, with a flat road around it for an easy walk and Mt. Banahaw in the background. Lakeside cafés such as <a href="https://www.google.com/maps/search/?api=1&amp;query=Mealia+Cafe+Sampaloc+Lake+San+Pablo" target="_blank" rel="noopener">Mealia Café</a> make a good last stop.</p>
           <p class="meta"><span class="tag">Sight · Free</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Sampaloc+Lake+San+Pablo+Laguna" target="_blank" rel="noopener">Map</a></p>
         </div>
@@ -584,19 +568,6 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
       <div><dt>Food</dt><dd>₱350–600</dd></div>
       <div class="total"><dt>Day, each</dt><dd>₱900–1,480</dd></div>
     </dl>
-    <div class="notes">
-      <aside class="warn">
-        <h3>Waterfall safety</h3>
-        <p>There are no lifeguards. Wear aqua shoes, keep your phone in a dry bag, and let's stay out of the water after heavy rain, when flash floods can come down without warning.</p>
-      </aside>
-      <aside class="note">
-        <h3>If it rains hard</h3>
-        <p>We skip the falls and keep the rest. Liliw's cafés and slipper street and the lake in San Pablo all work fine under an umbrella.</p>
-      </aside>
-      <aside class="note">
-        <p>Majayjay and Liliw sit on the slopes of Mt. Banahaw, so mornings are cool. Bring a light jacket.</p>
-      </aside>
-    </div>
   </section>
 
   <section id="dec29" aria-labelledby="h-dec29">
@@ -619,7 +590,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">9:00 am</p>
         <div class="what">
           <h3><a href="https://en.wikipedia.org/wiki/National_Museum_of_Fine_Arts_(Manila)" target="_blank" rel="noopener">National Museum of Fine Arts</a></h3>
-          <figure class="photo"><img src="img/nm-fine-arts.jpg" alt="The columned façade of the National Museum of Fine Arts at golden hour" width="960" height="637" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:National_Museum_of_Fine_Arts_fa%C3%A7ade_golden_hour_(Manila,_2024).jpg" target="_blank" rel="noopener">PhiliptheNumber1</a>, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/nm-fine-arts.jpg" alt="The columned façade of the National Museum of Fine Arts at golden hour" width="960" height="637" loading="lazy" decoding="async"></figure>
           <p>You'll see Juan Luna's Spoliarium, Amorsolo's sunlit fields and the old Senate session hall. It's free and open every day, and we'll give it 1½ hours.</p>
           <p class="meta"><span class="tag">Museum · Free</span><a href="https://www.nationalmuseum.gov.ph/" target="_blank" rel="noopener">Website</a><a href="https://www.google.com/maps/search/?api=1&amp;query=National+Museum+of+Fine+Arts+Manila" target="_blank" rel="noopener">Map</a></p>
         </div>
@@ -636,7 +607,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">12:00 pm</p>
         <div class="what">
           <h3>Lunch in <a href="https://en.wikipedia.org/wiki/Binondo" target="_blank" rel="noopener">Binondo</a></h3>
-          <figure class="photo"><img src="img/binondo.jpg" alt="A red and gold Chinatown arch in Binondo" width="960" height="723" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Lucky_Chinatown_Arch,_Manila,_Jun_2024.jpg" target="_blank" rel="noopener">Ralff Nestor Nacor</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/binondo.jpg" alt="A red and gold Chinatown arch in Binondo" width="960" height="723" loading="lazy" decoding="async"></figure>
           <p>The world's oldest Chinatown, founded in 1594, is 10–15 minutes away by jeep or Grab. We'll have dumplings at <a href="https://www.google.com/maps/search/?api=1&amp;query=Dong+Bei+Dumplings+Binondo" target="_blank" rel="noopener">Dong Bei</a>, fresh lumpia at <a href="https://www.google.com/maps/search/?api=1&amp;query=New+Po+Heng+Lumpia+House+Binondo" target="_blank" rel="noopener">New Po Heng</a>, and hopia from <a href="https://www.google.com/maps/search/?api=1&amp;query=Eng+Bee+Tin+Binondo" target="_blank" rel="noopener">Eng Bee Tin</a> to take home.</p>
           <p class="meta"><span class="tag">Food · ₱250–400</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Binondo+Manila" target="_blank" rel="noopener">Map</a></p>
         </div>
@@ -645,7 +616,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">1:15 pm</p>
         <div class="what">
           <h3>Coffee on <a href="https://en.wikipedia.org/wiki/Escolta_Street" target="_blank" rel="noopener">Escolta</a></h3>
-          <figure class="photo"><img src="img/escolta.jpg" alt="The Art Deco First United Building on Escolta Street" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:South_fa%C3%A7ade_of_the_First_United_Building_with_Regina_Building_to_the_right.jpg" target="_blank" rel="noopener">Ramon FVelasquez</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/escolta.jpg" alt="The Art Deco First United Building on Escolta Street" width="960" height="720" loading="lazy" decoding="async"></figure>
           <p>Next to Binondo is Escolta, Manila's old downtown street of prewar buildings. <a href="https://www.google.com/maps/search/?api=1&amp;query=Escolta+Coffee+Company+Manila" target="_blank" rel="noopener">Escolta Coffee Company</a> and <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Den+Escolta+Manila" target="_blank" rel="noopener">The Den</a> both sit in the 1928 Art Deco <a href="https://en.wikipedia.org/wiki/First_United_Building" target="_blank" rel="noopener">First United Building</a>, which also has small shops and art spaces.</p>
           <p class="meta"><span class="tag">Café · ₱120–200</span><a href="https://www.google.com/maps/search/?api=1&amp;query=First+United+Building+Escolta+Manila" target="_blank" rel="noopener">Map</a></p>
         </div>
@@ -654,7 +625,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">2:15 pm</p>
         <div class="what">
           <h3><a href="https://intramuros.gov.ph/" target="_blank" rel="noopener">Intramuros</a></h3>
-          <figure class="photo"><img src="img/fort-santiago.jpg" alt="The carved stone gate of Fort Santiago behind its moat" width="960" height="640" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Fuerte_de_Santiago,_Manila,_Filipinas,_2023-08-26,_DD_29.jpg" target="_blank" rel="noopener">Diego Delso</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/fort-santiago.jpg" alt="The carved stone gate of Fort Santiago behind its moat" width="960" height="640" loading="lazy" decoding="async"></figure>
           <p><a href="https://en.wikipedia.org/wiki/Fort_Santiago" target="_blank" rel="noopener">Fort Santiago</a> (₱75, students ₱50) is where Rizal spent his last night. Inside the fort, <a href="https://www.google.com/maps/search/?api=1&amp;query=Papa+Kape+Fort+Santiago" target="_blank" rel="noopener">Papa Kape</a> serves coffee in a 400-year-old water cistern, so try the black gulaman Americano. Then <a href="https://en.wikipedia.org/wiki/San_Agustin_Church_(Manila)" target="_blank" rel="noopener">San Agustin Church</a>, the country's oldest stone church (1607) and a UNESCO World Heritage Site, and <a href="https://en.wikipedia.org/wiki/Casa_Manila" target="_blank" rel="noopener">Casa Manila</a> (₱75), a furnished 19th-century house.</p>
           <p class="meta"><span class="tag">Museum · ₱75–350</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Fort+Santiago+Intramuros" target="_blank" rel="noopener">Map</a></p>
         </div>
@@ -671,7 +642,7 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
         <p class="when">5:15 pm</p>
         <div class="what">
           <h3>Sunset over Manila Bay</h3>
-          <figure class="photo"><img src="img/manila-bay.jpg" alt="A golden sunset over Manila Bay with boats in the water" width="960" height="640" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Manila_Bay_Sunset_by_Gerald_Mondala.jpg" target="_blank" rel="noopener">GRMondala</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+          <figure class="photo"><img src="img/manila-bay.jpg" alt="A golden sunset over Manila Bay with boats in the water" width="960" height="640" loading="lazy" decoding="async"></figure>
           <p>Carla and I stay for the sunset. We walk to the <a href="https://en.wikipedia.org/wiki/Rizal_Monument" target="_blank" rel="noopener">Rizal Monument</a>, near where Rizal was executed on 30 December 1896, and watch the sun set over the bay at about 5:30. Then it's the bus home from Lawton.</p>
           <p class="meta"><span class="tag">Sight · Free</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Rizal+Monument+Rizal+Park+Manila" target="_blank" rel="noopener">Map</a></p>
         </div>
@@ -683,16 +654,6 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
       <div><dt>Food</dt><dd>₱500–850</dd></div>
       <div class="total"><dt>Day, each</dt><dd>₱725–1,500</dd></div>
     </dl>
-    <div class="notes">
-      <aside class="note">
-        <h3>Faster way home</h3>
-        <p>Lyca, the 1Bataan ferry runs from the CCP Complex in Pasay to Orion in about 1½ hours. In 2025 it cost ₱499 walk-in or ₱249 with an online promo, and the afternoon trip left at 4:30 pm. We'll check the current schedule first.</p>
-      </aside>
-      <aside class="note">
-        <h3>Rizal, start to finish</h3>
-        <p>On Sunday we see the house where Rizal was born. On Tuesday we see the fort where he spent his last night and the park where he died, the day before Rizal Day.</p>
-      </aside>
-    </div>
   </section>
 
   <section id="budget" aria-labelledby="h-budget">
@@ -715,14 +676,6 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
       </table>
     </div>
     <p class="fine">These are estimates, and holiday rates can run higher. Food includes one café stop a day. There's no lodging to pay, since you're both staying at our place. Not counted: Lyca's bus each way (₱230–320, plus about ₱50–100 between Pasay and Alabang), pasalubong and tips.</p>
-    <ul class="save">
-      <li><span>Bring your student IDs. Fort Santiago drops from ₱75 to ₱50, and most museums have a student rate.</span></li>
-      <li><span>We pay tricycles per trip, not per head, and agree on the price and the pickup time before we get on.</span></li>
-      <li><span>Let's pack baon and water for Monday. Food near the falls costs more.</span></li>
-      <li><span>At cafés, brewed coffee and one pastry to share keeps it near ₱100–150 each.</span></li>
-      <li><span>A Grab split three ways can cost about the same per person as bus plus jeep on short hops. We'll save it for when we're tired, not the long Laguna rides.</span></li>
-      <li><span>Let's leave at the times shown. Holiday crowds fill the falls and the bus lines by mid-morning.</span></li>
-    </ul>
   </section>
 
   <section id="swaps" aria-labelledby="h-swaps">
@@ -736,9 +689,8 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
       </div>
       <div class="swap k-museum">
         <h3><a href="https://en.wikipedia.org/wiki/Villa_Escudero" target="_blank" rel="noopener">Villa Escudero</a>, near San Pablo</h3>
-        <figure class="photo"><img src="img/villa-escudero.jpg" alt="Water spilling over the low dam at Villa Escudero, where lunch tables sit in the shallows" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Don_Placido_Escudero_Dam_-_NHCP.jpg" target="_blank" rel="noopener">National Historical Commission of the Philippines</a>, public domain</figcaption></figure>
+        <figure class="photo"><img src="img/villa-escudero.jpg" alt="Water spilling over the low dam at Villa Escudero, where lunch tables sit in the shallows" width="960" height="720" loading="lazy" decoding="async"></figure>
         <p class="meta"><span class="tag">Museum + falls · about ₱1,890 weekday</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Escudero+Plantations+and+Resort" target="_blank" rel="noopener">Map</a></p>
-        <p>The splurge version of Monday. There's a private museum of Filipiniana and religious art, a carabao-cart ride, and a buffet lunch eaten with your feet in the water at the foot of a waterfall. It's on the Lucena bus route (we'd ask the conductor to drop us at the gate), and we'd need to book ahead.</p>
       </div>
     </div>
   </section>
@@ -767,22 +719,11 @@ Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
     </ul>
   </section>
 
-  <section id="checks" aria-labelledby="h-checks">
-    <p class="kicker">The week before</p>
-    <h2 id="h-checks">What I'll check before we go</h2>
-    <ol class="checks">
-      <li>The Genesis and Bataan Transit times for Lyca's trips on Saturday and Tuesday, or the 1Bataan ferry schedule.</li>
-      <li>The <a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener">PAGASA</a> forecast for Laguna on 28 December, which decides whether Monday includes the falls.</li>
-      <li>A Pansol resort with per-person day passes on Sunday 27 December, and its rate.</li>
-      <li>Holiday hours for the cafés, since small cafés often close for a few days around Christmas.</li>
-      <li>Holiday notices from the <a href="https://www.nationalmuseum.gov.ph/" target="_blank" rel="noopener">National Museum</a>, which is free and open daily, 9 am–6 pm.</li>
-      <li>Entrance fees. Fort Santiago and Casa Manila were ₱75 and Taytay Falls ₱50 at last listing, and holiday rates can be higher.</li>
-    </ol>
-  </section>
 
   <footer class="signoff">
     <p>Kita-kits on the 26th!</p>
     <p class="muted">Billie</p>
+    <p class="credits"><a href="credits.html">Photo credits</a></p>
   </footer>
 </main>
 

@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Billie, Lyca and Carla's plan for 26–29 Dec 2026: Rizal's hometown and the Pansol hot springs, Laguna waterfalls and Liliw cafés, then Manila's museums and Escolta coffee.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Holiday Lakwatsa · 26–29 Dec">
+<meta property="og:description" content="Our plan: museums, waterfalls, a hot-spring soak and good coffee, on a budget.">
+<meta property="og:url" content="https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/">
+<meta property="og:image" content="https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/img/taytay-falls.jpg">
+<meta name="theme-color" content="#1E4A2B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%231E4A2B'/%3E%3Ccircle%20cx='32'%20cy='24'%20r='8'%20fill='%23F2C230'/%3E%3Cpath%20d='M12%2042c7-6%2013-6%2020%200s13%206%2020%200'%20fill='none'%20stroke='%23C9A6F2'%20stroke-width='5'%20stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Holiday Lakwatsa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a field guide in one 760px column. Green band with the crew, photos and a sticky day switcher on top; each day is a photo timeline with its own cost line; budget, swaps, packing and checks close the page.
+   Palette: yellow (cafés, buttons, highlights), green (nature, the band), purple (museums, sights, links). */
+:root{
+  --paper:#F4F6EF; --card:#FFFFFF; --ink:#1B2419; --ink-2:#4F5C4B; --rule:#D8E0D0; --chip:#E8EFE0;
+  --band:#1E4A2B; --band-ink:#F1F7EC; --band-ink-2:#BCD3B3; --band-line:#2F5E3B;
+  --yellow:#F2C230; --yellow-hover:#FFD453; --yellow-soft:#FFF3C7; --on-yellow:#1B2419;
+  --green:#2E7D3F; --green-bright:#8FD69A;
+  --purple:#6B3FA0; --purple-bright:#C9A6F2; --purple-soft:#F1E9FA;
+  --transit:#7A857A; --dot-ring:rgba(27,36,25,.28);
+  --warn-bg:#FFF3C7; --warn-ink:#5E4300;
+  --focus:#6B3FA0;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+  padding-top:env(safe-area-inset-top, 0px);
+  padding-bottom:env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0E130D; --card:#151C13; --ink:#E8EEE3; --ink-2:#A4B19F; --rule:#28331F; --chip:#1B2518;
+    --band:#13301B; --band-ink:#EEF6E9; --band-ink-2:#B3CCA9; --band-line:#24482D;
+    --yellow:#F5CD4B; --yellow-hover:#FFDA66; --yellow-soft:#3A3212; --on-yellow:#1B2419;
+    --green:#7FCB8A; --green-bright:#8FD69A;
+    --purple:#C6A4F0; --purple-bright:#C9A6F2; --purple-soft:#271F33;
+    --transit:#8E9A8B; --dot-ring:rgba(232,238,227,.25);
+    --warn-bg:#3A3212; --warn-ink:#F7DC85;
+    --focus:#C6A4F0;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0E130D; --card:#151C13; --ink:#E8EEE3; --ink-2:#A4B19F; --rule:#28331F; --chip:#1B2518;
+  --band:#13301B; --band-ink:#EEF6E9; --band-ink-2:#B3CCA9; --band-line:#24482D;
+  --yellow:#F5CD4B; --yellow-hover:#FFDA66; --yellow-soft:#3A3212; --on-yellow:#1B2419;
+  --green:#7FCB8A; --green-bright:#8FD69A;
+  --purple:#C6A4F0; --purple-bright:#C9A6F2; --purple-soft:#271F33;
+  --transit:#8E9A8B; --dot-ring:rgba(232,238,227,.25);
+  --warn-bg:#3A3212; --warn-ink:#F7DC85;
+  --focus:#C6A4F0;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+img{max-width:100%}
+@media (prefers-reduced-motion: no-preference){ html{scroll-behavior:smooth} }
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:var(--f-body); font-size:16px; line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top, 0px);
+  z-index:10; background:var(--band);
+}
+a{color:var(--purple); text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--focus); outline-offset:2px; border-radius:4px}
+
+.wrap{
+  max-width:760px; margin-inline:auto;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));
+  padding-right:max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* Hero band */
+.hero{
+  background:var(--band); color:var(--band-ink);
+  margin-top:calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top:calc(env(safe-area-inset-top, 0px) + 2.25rem);
+  padding-bottom:1.75rem;
+}
+.hero .wrap{display:grid; gap:1rem}
+.hero a{color:var(--yellow)}
+.crew{margin:0; display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .5rem}
+.pill{
+  display:inline-flex; align-items:center; gap:.4rem; padding:.2rem .65rem .2rem .5rem;
+  border-radius:999px; border:1px solid var(--band-line); font-weight:600; font-size:.88rem;
+}
+.pill::before{content:""; width:.6rem; height:.6rem; border-radius:50%; background:var(--pill-dot)}
+.p-yellow{--pill-dot:var(--yellow)}
+.p-green{--pill-dot:var(--green-bright)}
+.p-purple{--pill-dot:var(--purple-bright)}
+.dates{font-size:.8rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--band-ink-2); margin-left:.25rem}
+h1{
+  margin:0; font-family:var(--f-display); font-weight:800;
+  font-size:clamp(2.4rem, 9vw, 3.8rem); line-height:.98; letter-spacing:-.02em;
+  text-wrap:balance;
+}
+h1 .hl{color:var(--yellow)}
+.lede{margin:0; max-width:62ch; color:var(--band-ink); font-size:1.05rem}
+.strip{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:.5rem}
+.strip img{display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:10px; background:var(--band-line)}
+.facts{
+  margin:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr));
+  gap:.75rem 1.25rem; padding-top:.75rem; border-top:1px solid var(--band-line);
+}
+.facts div{min-width:0}
+.facts dt{font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; color:var(--band-ink-2); font-weight:600}
+.facts dd{margin:.1rem 0 0; font-weight:600; font-variant-numeric:tabular-nums}
+.copy-row{display:flex; flex-wrap:wrap; align-items:center; gap:.5rem .9rem}
+.btn{
+  font:inherit; font-weight:600; font-size:.92rem; cursor:pointer;
+  border-radius:999px; padding:.6rem 1.05rem; border:1px solid transparent;
+}
+.btn-yellow{background:var(--yellow); color:var(--on-yellow)}
+.btn-yellow:hover{background:var(--yellow-hover)}
+.btn-yellow:focus-visible{outline-color:var(--band-ink)}
+.btn-quiet{background:transparent; color:var(--ink-2); border-color:var(--rule)}
+.btn-quiet:hover{color:var(--ink); border-color:var(--ink-2)}
+.status{font-size:.88rem; color:var(--band-ink-2)}
+.plan-text{
+  width:100%; min-height:18rem; font:inherit; font-size:.88rem; line-height:1.45;
+  border-radius:10px; border:1px solid var(--band-line); padding:.75rem;
+  background:var(--card); color:var(--ink);
+}
+
+/* Sticky day switcher */
+.daynav{
+  position:sticky; top:env(safe-area-inset-top, 0px); z-index:9;
+  background:var(--band); border-bottom:1px solid var(--band-line);
+}
+.chips{
+  position:relative; display:flex; gap:.4rem; overflow-x:auto; scrollbar-width:none;
+  padding-block:.55rem;
+}
+.chips::-webkit-scrollbar{display:none}
+.chips a{
+  flex:0 0 auto; text-decoration:none; color:var(--band-ink-2);
+  font-size:.88rem; font-weight:600; padding:.35rem .8rem; border-radius:999px;
+  font-variant-numeric:tabular-nums; white-space:nowrap;
+}
+.chips a:hover{color:var(--band-ink)}
+.chips a[aria-current="true"]{background:var(--yellow); color:var(--on-yellow)}
+.chips a:focus-visible{outline-color:var(--band-ink)}
+
+/* Main */
+main.wrap{padding-block:2rem 2.5rem; display:grid; gap:3rem}
+section{scroll-margin-top:calc(env(safe-area-inset-top, 0px) + 64px); min-width:0}
+h2{
+  margin:0; font-family:var(--f-display); font-weight:700; font-size:clamp(1.45rem, 4.5vw, 1.85rem);
+  line-height:1.15; letter-spacing:-.01em; text-wrap:balance;
+}
+h3{margin:0; font-size:1.02rem; font-weight:650; line-height:1.3}
+h3 a{color:inherit; text-decoration:underline; text-decoration-color:var(--purple); text-decoration-thickness:2px; text-underline-offset:3px}
+h3 a:hover{color:var(--purple)}
+p{margin:0}
+.kicker{
+  margin:0 0 .35rem; font-size:.75rem; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-2);
+}
+.muted{color:var(--ink-2)}
+
+/* At a glance */
+.glance{display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:.75rem; margin-top:1rem}
+@media (max-width: 720px){ .glance{grid-template-columns:repeat(2, minmax(0, 1fr))} }
+.g-card{
+  display:grid; grid-template-rows:auto auto 1fr auto; gap:.35rem; min-width:0;
+  background:var(--card); border:1px solid var(--rule); border-radius:12px; padding:.85rem .9rem;
+  text-decoration:none; color:var(--ink);
+}
+.g-card:hover{border-color:var(--purple)}
+.g-date{font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-2)}
+.g-title{font-family:var(--f-display); font-weight:700; font-size:1.08rem; line-height:1.15}
+.g-stops{font-size:.86rem; color:var(--ink-2)}
+.g-foot{display:flex; flex-wrap:wrap; justify-content:space-between; gap:.25rem .5rem; font-size:.82rem; font-variant-numeric:tabular-nums; padding-top:.4rem; border-top:1px solid var(--rule)}
+.g-foot strong{font-weight:650}
+.dots{display:inline-flex; gap:.25rem; align-items:center}
+.dot{width:.6rem; height:.6rem; border-radius:50%; background:var(--dot, var(--transit)); box-shadow:inset 0 0 0 1px var(--dot-ring); display:inline-block; flex:0 0 auto}
+.legend{list-style:none; margin:.9rem 0 0; padding:0; display:flex; flex-wrap:wrap; gap:.35rem 1rem; font-size:.82rem; color:var(--ink-2)}
+.legend li{display:inline-flex; align-items:center; gap:.4rem}
+
+.why{
+  margin-top:1rem; background:var(--purple-soft); border-radius:12px; padding:1rem 1.1rem;
+  display:grid; gap:.4rem;
+}
+.why p{max-width:66ch}
+
+/* Day */
+.day-head{display:grid; gap:.45rem; padding-bottom:1rem; border-bottom:1px solid var(--rule)}
+.day-date{
+  margin:0; font-size:.8rem; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-2);
+  font-variant-numeric:tabular-nums;
+}
+.day-why{color:var(--ink-2); max-width:62ch}
+.leave{
+  justify-self:start; display:inline-flex; gap:.5rem; align-items:baseline;
+  background:var(--yellow-soft); border-radius:999px;
+  padding:.3rem .85rem; font-size:.88rem; font-variant-numeric:tabular-nums;
+}
+.leave span{color:var(--ink-2)}
+
+.tl{list-style:none; margin:1.25rem 0 0; padding:0}
+.tl li{display:grid; grid-template-columns:5.2rem minmax(0, 1fr); gap:.9rem}
+.when{
+  font-variant-numeric:tabular-nums; font-weight:650; font-size:.9rem; color:var(--ink-2);
+  padding-top:.05rem; text-align:right;
+}
+.what{
+  position:relative; border-left:2px solid var(--rule); padding:0 0 1.5rem 1.1rem;
+  display:grid; gap:.45rem; min-width:0;
+}
+.tl li:last-child .what{padding-bottom:.25rem}
+.what::before{
+  content:""; position:absolute; left:-7px; top:.32rem; width:12px; height:12px; border-radius:50%;
+  background:var(--dot, var(--transit)); box-shadow:0 0 0 3px var(--paper), inset 0 0 0 1px var(--dot-ring);
+}
+.what p{max-width:62ch}
+@media (max-width: 480px){
+  .tl li{grid-template-columns:4.3rem minmax(0, 1fr); gap:.7rem}
+  .what{padding-left:.95rem}
+}
+.photo{margin:.15rem 0 0; display:grid; gap:.3rem; max-width:560px}
+.photo img{display:block; width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; border-radius:12px; background:var(--chip)}
+.photo figcaption{font-size:.72rem; color:var(--ink-2)}
+.photo figcaption a{color:inherit}
+.meta{display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .7rem; font-size:.8rem}
+.tag{
+  display:inline-flex; align-items:center; gap:.38rem; font-weight:600; letter-spacing:.01em;
+  padding:.12rem .55rem; border-radius:999px; border:1px solid var(--rule); background:var(--card); color:var(--ink-2);
+  font-variant-numeric:tabular-nums;
+}
+.tag::before{content:""; width:.5rem; height:.5rem; border-radius:50%; background:var(--dot, var(--transit)); box-shadow:inset 0 0 0 1px var(--dot-ring)}
+.meta a{font-weight:600}
+
+.k-museum{--dot:var(--purple)}
+.k-nature{--dot:var(--green)}
+.k-food{--dot:var(--yellow)}
+.k-transit{--dot:var(--transit)}
+
+.costs{
+  margin:1rem 0 0; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr));
+  border:1px solid var(--rule); border-radius:12px; background:var(--card); overflow:hidden;
+}
+.costs div{padding:.7rem .85rem; min-width:0}
+.costs div + div{border-left:1px solid var(--rule)}
+.costs dt{font-size:.7rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-2)}
+.costs dd{margin:.15rem 0 0; font-weight:650; font-variant-numeric:tabular-nums}
+.costs .total{background:var(--yellow-soft)}
+.costs .total dd{font-family:var(--f-display); font-weight:700; font-size:1.05rem}
+@media (max-width: 560px){
+  .costs{grid-template-columns:repeat(2, minmax(0, 1fr))}
+  .costs div + div{border-left:0}
+  .costs div:nth-child(even){border-left:1px solid var(--rule)}
+  .costs div:nth-child(n+3){border-top:1px solid var(--rule)}
+}
+
+.notes{display:grid; gap:.75rem; margin-top:1rem}
+.note, .warn{border-radius:12px; padding:.9rem 1rem; display:grid; gap:.3rem}
+.note{background:var(--chip)}
+.warn{background:var(--warn-bg); color:var(--warn-ink)}
+.note p, .warn p{max-width:66ch}
+.note h3, .warn h3{font-size:.92rem}
+
+/* Budget */
+.table-wrap{overflow-x:auto; margin-top:1rem; border:1px solid var(--rule); border-radius:12px; background:var(--card)}
+table{width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; min-width:520px}
+th, td{padding:.65rem .8rem; text-align:right; border-bottom:1px solid var(--rule); white-space:nowrap}
+th:first-child, td:first-child{text-align:left}
+thead th{font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-2); font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+tfoot td{border-top:2px solid var(--ink-2); border-bottom:0; font-weight:700}
+tfoot td:last-child{font-family:var(--f-display); font-size:1.05rem; background:var(--yellow-soft)}
+.fine{font-size:.88rem; color:var(--ink-2); margin-top:.75rem; max-width:68ch}
+.save{margin:1.25rem 0 0; padding:0; list-style:none; display:grid; gap:.6rem}
+.save li{display:grid; grid-template-columns:1.4rem minmax(0, 1fr); gap:.4rem}
+.save li::before{content:"₱"; font-weight:700; color:var(--green)}
+
+/* Swaps */
+.swaps{display:grid; margin-top:.5rem}
+.swap{display:grid; gap:.4rem; padding-block:1rem; border-bottom:1px solid var(--rule)}
+.swap:last-child{border-bottom:0}
+.swap p{max-width:64ch}
+
+/* Packing */
+.pack-head{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.5rem 1rem; margin-top:.5rem}
+.pack{list-style:none; margin:1rem 0 0; padding:0; display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:.15rem 1.25rem}
+@media (max-width: 560px){ .pack{grid-template-columns:minmax(0, 1fr)} }
+.pack li{display:flex; align-items:flex-start; gap:.65rem; padding:.5rem 0; border-bottom:1px solid var(--rule)}
+.pack input{width:1.15rem; height:1.15rem; margin:.15rem 0 0; accent-color:var(--purple); flex:0 0 auto}
+.pack label{cursor:pointer}
+.pack input:checked + label{color:var(--ink-2); text-decoration:line-through; text-decoration-thickness:1px}
+
+/* Checks + sign-off */
+.checks{margin:1rem 0 0; padding-left:1.2rem; display:grid; gap:.55rem}
+.checks li{max-width:66ch}
+.signoff{display:grid; gap:.2rem; padding-top:1.5rem; border-top:1px solid var(--rule)}
+.signoff p:first-child{font-family:var(--f-display); font-weight:700; font-size:1.5rem}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="crew"><span class="pill p-yellow">Billie</span><span class="pill p-green">Lyca</span><span class="pill p-purple">Carla</span><span class="dates">26–29 Dec 2026</span></p>
+    <h1>Holiday <span class="hl">Lakwatsa</span></h1>
+    <p class="lede">Lyca, Carla, here's our plan! Three days of museums, waterfalls, a hot-spring soak and good coffee, all on a budget. We'll stay in Alabang and go out on day trips by bus, jeep, tricycle and LRT. Tap a place's name to read about it, or Map for directions.</p>
+    <div class="strip">
+      <img src="img/taytay-falls.jpg" alt="Taytay Falls in Majayjay, Laguna" width="960" height="720" title="Photo: mollyboy, CC BY 2.0">
+      <img src="img/nm-fine-arts.jpg" alt="The National Museum of Fine Arts in Manila at golden hour" width="960" height="637" title="Photo: PhiliptheNumber1, CC BY 4.0">
+      <img src="img/manila-bay.jpg" alt="Sunset over Manila Bay" width="960" height="640" title="Photo: GRMondala, CC BY-SA 4.0">
+    </div>
+    <dl class="facts">
+      <div><dt>Budget each</dt><dd>about ₱2,600–4,900</dd></div>
+      <div><dt>Bataan bus</dt><dd>₱230–320 each way</dd></div>
+      <div><dt>Earliest start</dt><dd>5:30 am, Mon 28</dd></div>
+      <div><dt>Not counted</dt><dd>pasalubong, tips</dd></div>
+    </dl>
+    <div class="copy-row">
+      <button class="btn btn-yellow" id="copyPlan" type="button">Copy the plan for our group chat</button>
+      <span class="status" id="copyStatus" role="status"></span>
+    </div>
+    <textarea class="plan-text" id="planText" readonly hidden aria-label="Plan as plain text">Holiday Lakwatsa · Billie, Lyca and Carla · Dec 26–29
+
+SAT 26 · Arrival day. Bus from Bataan to Pasay, then to Alabang. Dinner and coffee nearby.
+
+SUN 27 · Rizal + hot springs (we leave 8:00 am)
+Rizal Shrine, Calamba (free) → Pansol hot spring day pass (about ₱150–450) → coffee in Los Baños → buko pie
+
+MON 28 · Falls + Liliw (we leave 5:30 am)
+Bus to Sta. Cruz → Taytay Falls, Majayjay (₱50) → lunch, coffee and tsinelas in Liliw → Sampaloc Lake, San Pablo → bus home
+
+TUE 29 · Manila + send-off (we leave 7:30 am)
+National Museum (free) → lunch in Binondo + coffee on Escolta → Intramuros: Fort Santiago (₱75) → bus to Bataan from Pasay
+
+Budget: about ₱2,600–4,900 each, plus the Bataan bus.
+Bring: cash in small bills, student ID, aqua shoes, towel, change of clothes, dry bag.
+Full plan: https://billiejoshtarroza-blip.github.io/holiday-lakwatsa/</textarea>
+  </div>
+</header>
+
+<nav class="daynav" aria-label="Jump to a day">
+  <div class="wrap chips">
+    <a href="#plan">Overview</a>
+    <a href="#dec26">Sat 26</a>
+    <a href="#dec27">Sun 27</a>
+    <a href="#dec28">Mon 28</a>
+    <a href="#dec29">Tue 29</a>
+    <a href="#budget">Budget</a>
+    <a href="#pack">Packing</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="plan" aria-labelledby="h-plan">
+    <p class="kicker">At a glance</p>
+    <h2 id="h-plan">Four days, one theme each</h2>
+    <div class="glance">
+      <a class="g-card" href="#dec26">
+        <span class="g-date">Sat 26</span>
+        <span class="g-title">Arrival day</span>
+        <span class="g-stops">Bus from Bataan, then dinner and coffee near home.</span>
+        <span class="g-foot"><span class="dots"><span class="dot k-transit"></span><span class="dot k-food"></span></span><strong>₱300–550</strong></span>
+      </a>
+      <a class="g-card" href="#dec27">
+        <span class="g-date">Sun 27 · 8:00</span>
+        <span class="g-title">Rizal + hot springs</span>
+        <span class="g-stops">Rizal Shrine, Pansol day pass, Los Baños café, buko pie.</span>
+        <span class="g-foot"><span class="dots"><span class="dot k-museum"></span><span class="dot k-nature"></span><span class="dot k-food"></span></span><strong>₱700–1,400</strong></span>
+      </a>
+      <a class="g-card" href="#dec28">
+        <span class="g-date">Mon 28 · 5:30</span>
+        <span class="g-title">Falls + Liliw</span>
+        <span class="g-stops">Taytay Falls, Liliw cafés and slippers, Sampaloc Lake.</span>
+        <span class="g-foot"><span class="dots"><span class="dot k-nature"></span><span class="dot k-food"></span><span class="dot k-museum"></span></span><strong>₱900–1,480</strong></span>
+      </a>
+      <a class="g-card" href="#dec29">
+        <span class="g-date">Tue 29 · 7:30</span>
+        <span class="g-title">Manila + send-off</span>
+        <span class="g-stops">National Museum, Binondo, Escolta coffee, Intramuros.</span>
+        <span class="g-foot"><span class="dots"><span class="dot k-museum"></span><span class="dot k-food"></span><span class="dot k-nature"></span></span><strong>₱725–1,500</strong></span>
+      </a>
+    </div>
+    <ul class="legend" aria-label="What the colored dots mean">
+      <li class="k-museum"><span class="dot"></span>Museums and sights</li>
+      <li class="k-nature"><span class="dot"></span>Falls, springs and lakes</li>
+      <li class="k-food"><span class="dot"></span>Cafés and food</li>
+      <li class="k-transit"><span class="dot"></span>Getting there</li>
+    </ul>
+    <div class="why">
+      <h3>Why the days are in this order</h3>
+      <p>The trip from Bataan passes through Manila both ways, so Tuesday is our Manila day, and it ends a short LRT ride from the Bataan buses in Pasay.</p>
+      <p>The Rizal Shrine closes on Mondays, so we see it on Sunday with the hot springs, an easy hour from Alabang after Saturday's long bus ride. Waterfalls don't close, so Monday is falls day, and a weekday is calmer at the falls than a Sunday.</p>
+    </div>
+  </section>
+
+  <section id="dec26" aria-labelledby="h-dec26">
+    <header class="day-head">
+      <p class="day-date">Sat · 26 Dec · Arrival</p>
+      <h2 id="h-dec26">Welcome to Alabang!</h2>
+      <p class="day-why">Let's keep it easy today. The early starts begin tomorrow.</p>
+    </header>
+    <ol class="tl">
+      <li class="k-transit">
+        <p class="when">Daytime</p>
+        <div class="what">
+          <h3>From Bataan to Alabang</h3>
+          <p>If you're coming from Bataan, Genesis and Bataan Transit run buses to Pasay and Cubao, about 3–3½ hours for ₱230–320 depending on your town. Pasay is the closer end, and from there a bus or a Grab to Alabang takes about 45–60 minutes. The 1Bataan ferry from Orion to the CCP Complex in Pasay is faster but costs more. Message the group chat when you're on the bus.</p>
+          <p class="meta"><span class="tag">Transit · ₱230–320</span></p>
+        </div>
+      </li>
+      <li class="k-food">
+        <p class="when">Dinner</p>
+        <div class="what">
+          <h3>Dinner close to home</h3>
+          <p>We'll have Filipino comfort food at one of the Alabang malls, like chicken inasal with unli-rice, a turo-turo spread or the food court. Then coffee or dessert at a café nearby while we go over the plan.</p>
+          <p class="meta"><span class="tag">Food and café · ₱300–550</span></p>
+        </div>
+      </li>
+      <li class="k-transit">
+        <p class="when">Tonight</p>
+        <div class="what">
+          <h3>Get set for tomorrow</h3>
+          <p>Bring cash in ₱20, ₱50 and ₱100 bills, since jeeps, tricycles and the falls take cash only. Install Grab if you don't have it yet. I'll check the weather for Monday's falls, and let's sleep early.</p>
+          <p class="meta"><span class="tag">Prep</span></p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="dec27" aria-labelledby="h-dec27">
+    <header class="day-head">
+      <p class="day-date">Sun · 27 Dec · Calamba and Los Baños</p>
+      <h2 id="h-dec27">Rizal's hometown and a hot soak</h2>
+      <p class="day-why">An easy day, an hour from home. The shrine is open on Sundays, and the hot springs are a short jeep ride away.</p>
+      <p class="leave"><span>We leave Alabang</span><strong>8:00 am</strong></p>
+    </header>
+    <ol class="tl">
+      <li class="k-transit">
+        <p class="when">8:00 am</p>
+        <div class="what">
+          <h3>Bus to Calamba</h3>
+          <p>We take any Sta. Cruz or Calamba bus on SLEX and get off at Calamba Crossing (about 45–60 minutes, roughly ₱70–100), then a jeep or tricycle into the old town center.</p>
+          <p class="meta"><span class="tag">Transit</span></p>
+        </div>
+      </li>
+      <li class="k-museum">
+        <p class="when">9:00 am</p>
+        <div class="what">
+          <h3><a href="https://en.wikipedia.org/wiki/Rizal_Shrine_(Calamba)" target="_blank" rel="noopener">Rizal Shrine, Calamba</a></h3>
+          <figure class="photo"><img src="img/rizal-shrine.jpg" alt="The Rizal Shrine in Calamba, a two-storey house with a garden and a statue of young Rizal and his dog" width="960" height="637" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Rizal_Shrine_Outdoor_(Calamba,_Laguna).jpg" target="_blank" rel="noopener">Tsambaproductions</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption></figure>
+          <p>This is a rebuilt version of the house where José Rizal was born on 19 June 1861. The rooms tell his family's story, and there are more exhibits in the garden. It's free (donations welcome) and open Tuesday to Sunday, about 8 am to 4 pm. Nearby you'll see the church where he was baptized and the giant clay jar at the plaza, a nod to the town's name (kalan plus banga).</p>
+          <p class="meta"><span class="tag">Museum · Free</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Rizal+Shrine+Calamba+Laguna" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-nature">
+        <p class="when">10:30 am</p>
+        <div class="what">
+          <h3>Pansol hot springs</h3>
+          <figure class="photo"><img src="img/pansol.jpg" alt="A public hot-spring pool in Pansol, Calamba" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Pansoljf8615_08.JPG" target="_blank" rel="noopener">Ramon FVelasquez</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption></figure>
+          <p>A 15–20 minute jeep ride toward Los Baños. Pansol is lined with hot-spring resorts, but over the holidays many rent the whole place to one group, and Sundays are the busiest. I'll call ahead for a resort with per-person day passes. We soak until early afternoon and have lunch there.</p>
+          <p class="meta"><span class="tag">Hot spring · ₱150–450</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Pansol+hot+spring+resort+Calamba" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-food">
+        <p class="when">2:30 pm</p>
+        <div class="what">
+          <h3>Coffee in Los Baños</h3>
+          <figure class="photo"><img src="img/uplb.jpg" alt="The UP Los Baños sign at the university gate" width="960" height="680" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:University_of_the_Philippines_at_Los_Banos-Gate.jpg" target="_blank" rel="noopener">Julia Sumangil</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></figcaption></figure>
+          <p>Los Baños is a university town, so cafés are cheap. We can try <a href="https://www.google.com/maps/search/?api=1&amp;query=Common+Grounds+Los+Banos" target="_blank" rel="noopener">Common-Grounds</a> near the UPLB gate or <a href="https://www.google.com/maps/search/?api=1&amp;query=Cafe+Antonio+Los+Banos" target="_blank" rel="noopener">Cafe Antonio</a> on the highway in Maahas, then walk off the merienda on the leafy <a href="https://en.wikipedia.org/wiki/University_of_the_Philippines_Los_Ba%C3%B1os" target="_blank" rel="noopener">UP Los Baños</a> campus, which is free.</p>
+          <p class="meta"><span class="tag">Café · ₱100–200</span></p>
+        </div>
+      </li>
+      <li class="k-food">
+        <p class="when">4:00 pm</p>
+        <div class="what">
+          <h3>Buko pie for pasalubong</h3>
+          <p>Let's grab a whole pie at The Original Buko Pie on the highway in Los Baños.</p>
+          <p class="meta"><span class="tag">Food</span><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Original+Buko+Pie+Los+Banos" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-transit">
+        <p class="when">4:30 pm</p>
+        <div class="what">
+          <h3>Head home</h3>
+          <p>Bus toward Alabang from the highway, about an hour. We're home by about 6 pm, with an early night before Monday's 5:30 start.</p>
+          <p class="meta"><span class="tag">Transit</span></p>
+        </div>
+      </li>
+    </ol>
+    <dl class="costs" aria-label="Estimated cost per person, Sunday">
+      <div><dt>Transport</dt><dd>₱200–300</dd></div>
+      <div><dt>Entrance</dt><dd>₱150–450</dd></div>
+      <div><dt>Food</dt><dd>₱350–650</dd></div>
+      <div class="total"><dt>Day, each</dt><dd>₱700–1,400</dd></div>
+    </dl>
+    <div class="notes">
+      <aside class="note">
+        <h3>A cheaper soak</h3>
+        <p>Los Baños means "the baths", and the town's old public hot-spring bath has long been the cheapest dip around. It's basic, so we'd ask around whether it's open first.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="dec28" aria-labelledby="h-dec28">
+    <header class="day-head">
+      <p class="day-date">Mon · 28 Dec · Majayjay, Liliw and San Pablo</p>
+      <h2 id="h-dec28">Falls, slippers and a crater lake</h2>
+      <p class="day-why">Our longest day. A cold waterfall in the morning, cafés in an old mountain town at lunch, and a lake walk before the bus home.</p>
+      <p class="leave"><span>We leave Alabang</span><strong>5:30 am</strong></p>
+    </header>
+    <ol class="tl">
+      <li class="k-transit">
+        <p class="when">5:30 am</p>
+        <div class="what">
+          <h3>Bus to Sta. Cruz, Laguna</h3>
+          <p>HM Transport and other Sta. Cruz buses leave from Alabang (about 1½–2½ hours, around ₱160). I'll check the stop and the first trip on <a href="https://sakay.ph/" target="_blank" rel="noopener">Sakay.ph</a> the night before.</p>
+          <p class="meta"><span class="tag">Transit</span></p>
+        </div>
+      </li>
+      <li class="k-transit">
+        <p class="when">8:00 am</p>
+        <div class="what">
+          <h3>Jeep to Majayjay</h3>
+          <p>From Sta. Cruz, a jeep bound for Majayjay takes about 45 minutes (₱40–50). We'll grab breakfast in Sta. Cruz or in Majayjay town.</p>
+          <p class="meta"><span class="tag">Transit</span></p>
+        </div>
+      </li>
+      <li class="k-nature">
+        <p class="when">9:00 am</p>
+        <div class="what">
+          <h3>Taytay Falls, Majayjay</h3>
+          <figure class="photo"><img src="img/taytay-falls.jpg" alt="Taytay Falls pouring into a green, rocky pool" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Taytay_falls_Majayjay.jpg" target="_blank" rel="noopener">mollyboy</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></figcaption></figure>
+          <p>A tricycle from town is about ₱80 for the trip. Entrance is ₱30 plus a ₱20 environmental fee, cash only. A short walk takes us to a tall falls with a cold, clear pool you can swim in. We'll stay 1½–2 hours and agree on a pickup time with the driver.</p>
+          <p class="meta"><span class="tag">Falls · ₱50</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Taytay+Falls+Majayjay+Laguna" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-museum">
+        <p class="when">11:15 am</p>
+        <div class="what">
+          <h3><a href="https://en.wikipedia.org/wiki/Saint_Gregory_the_Great_Parish_Church_(Majayjay)" target="_blank" rel="noopener">Majayjay church</a></h3>
+          <figure class="photo"><img src="img/majayjay-church.jpg" alt="The stone façade of the Majayjay church" width="960" height="723" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Majayjay_Church,_Laguna,_Jul_2024.jpg" target="_blank" rel="noopener">Ralff Nestor Nacor</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+          <p>A quick stop at the huge Spanish-era stone church in the town center.</p>
+          <p class="meta"><span class="tag">Sight · Free</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Majayjay+Church+Laguna" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-food">
+        <p class="when">12:00 pm</p>
+        <div class="what">
+          <h3>Lunch, coffee and slippers in <a href="https://en.wikipedia.org/wiki/Liliw" target="_blank" rel="noopener">Liliw</a></h3>
+          <figure class="photo"><img src="img/liliw-church.jpg" alt="The red-brick church of Liliw, Laguna" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Liliw,LagunaChurchjf6052_07.JPG" target="_blank" rel="noopener">Ramon FVelasquez</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption></figure>
+          <p>Liliw is the next town over by jeep or tricycle. It's the slipper town, with a whole street of handmade tsinelas at low prices, and its <a href="https://en.wikipedia.org/wiki/Saint_John_the_Baptist_Parish_Church_(Liliw)" target="_blank" rel="noopener">red-brick church</a> is worth a photo. For coffee, <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Brew+Liliw+Laguna" target="_blank" rel="noopener">The Brew</a> on Gatayaw Street is known for its Spanish latte with ensaymada or cinnamon rolls, and <a href="https://www.google.com/maps/search/?api=1&amp;query=Hombre+Brew+Liliw" target="_blank" rel="noopener">Hombre Brew</a> is a walk-up café in an old house on J.P. Rizal Street.</p>
+          <p class="meta"><span class="tag">Food and café · ₱250–450</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Liliw+Laguna" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-nature">
+        <p class="when">2:15 pm</p>
+        <div class="what">
+          <h3><a href="https://en.wikipedia.org/wiki/Lake_Sampaloc" target="_blank" rel="noopener">Sampaloc Lake, San Pablo</a></h3>
+          <figure class="photo"><img src="img/sampaloc-lake.jpg" alt="The boardwalk along Sampaloc Lake with Mt. Banahaw in the distance" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Sampaloc_Lake_boardwalk_with_Mount_Banahaw_view_(San_Pablo,_Laguna;_10-08-2022).jpg" target="_blank" rel="noopener">Patrickroque01</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+          <p>A jeep to San Pablo takes about 30–45 minutes. Sampaloc is the biggest of San Pablo's seven crater lakes, with a flat road around it for an easy walk and Mt. Banahaw in the background. Lakeside cafés such as <a href="https://www.google.com/maps/search/?api=1&amp;query=Mealia+Cafe+Sampaloc+Lake+San+Pablo" target="_blank" rel="noopener">Mealia Café</a> make a good last stop.</p>
+          <p class="meta"><span class="tag">Sight · Free</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Sampaloc+Lake+San+Pablo+Laguna" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-transit">
+        <p class="when">4:00 pm</p>
+        <div class="what">
+          <h3>Head home</h3>
+          <p>We catch a Manila-bound bus on the highway in San Pablo and get off in Alabang (about 1½–2 hours). Home around 6–7 pm.</p>
+          <p class="meta"><span class="tag">Transit</span></p>
+        </div>
+      </li>
+    </ol>
+    <dl class="costs" aria-label="Estimated cost per person, Monday">
+      <div><dt>Transport</dt><dd>₱500–750</dd></div>
+      <div><dt>Entrance</dt><dd>₱50–130</dd></div>
+      <div><dt>Food</dt><dd>₱350–600</dd></div>
+      <div class="total"><dt>Day, each</dt><dd>₱900–1,480</dd></div>
+    </dl>
+    <div class="notes">
+      <aside class="warn">
+        <h3>Waterfall safety</h3>
+        <p>There are no lifeguards. Wear aqua shoes, keep your phone in a dry bag, and let's stay out of the water after heavy rain, when flash floods can come down without warning.</p>
+      </aside>
+      <aside class="note">
+        <h3>If it rains hard</h3>
+        <p>We skip the falls and keep the rest. Liliw's cafés and slipper street and the lake in San Pablo all work fine under an umbrella.</p>
+      </aside>
+      <aside class="note">
+        <p>Majayjay and Liliw sit on the slopes of Mt. Banahaw, so mornings are cool. Bring a light jacket.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="dec29" aria-labelledby="h-dec29">
+    <header class="day-head">
+      <p class="day-date">Tue · 29 Dec · Manila</p>
+      <h2 id="h-dec29">Museums, coffee and the walled city</h2>
+      <p class="day-why">Our last day together. If you're heading back to Bataan this afternoon, bring your bag along and pack light, since big bags may have to be checked at the museum entrance.</p>
+      <p class="leave"><span>We leave Alabang</span><strong>7:30 am</strong></p>
+    </header>
+    <ol class="tl">
+      <li class="k-transit">
+        <p class="when">7:30 am</p>
+        <div class="what">
+          <h3>Ride into Manila</h3>
+          <p>We take a bus bound for Lawton or Taft Avenue on SLEX (about 1–1¾ hours, ₱65–120), or the Alabang–Baclaran jeep and then LRT-1 north to United Nations station, a short walk from the museums.</p>
+          <p class="meta"><span class="tag">Transit</span></p>
+        </div>
+      </li>
+      <li class="k-museum">
+        <p class="when">9:00 am</p>
+        <div class="what">
+          <h3><a href="https://en.wikipedia.org/wiki/National_Museum_of_Fine_Arts_(Manila)" target="_blank" rel="noopener">National Museum of Fine Arts</a></h3>
+          <figure class="photo"><img src="img/nm-fine-arts.jpg" alt="The columned façade of the National Museum of Fine Arts at golden hour" width="960" height="637" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:National_Museum_of_Fine_Arts_fa%C3%A7ade_golden_hour_(Manila,_2024).jpg" target="_blank" rel="noopener">PhiliptheNumber1</a>, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></figcaption></figure>
+          <p>You'll see Juan Luna's Spoliarium, Amorsolo's sunlit fields and the old Senate session hall. It's free and open every day, and we'll give it 1½ hours.</p>
+          <p class="meta"><span class="tag">Museum · Free</span><a href="https://www.nationalmuseum.gov.ph/" target="_blank" rel="noopener">Website</a><a href="https://www.google.com/maps/search/?api=1&amp;query=National+Museum+of+Fine+Arts+Manila" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-museum">
+        <p class="when">10:30 am</p>
+        <div class="what">
+          <h3><a href="https://en.wikipedia.org/wiki/National_Museum_of_Anthropology_(Manila)" target="_blank" rel="noopener">Anthropology</a> or <a href="https://en.wikipedia.org/wiki/National_Museum_of_Natural_History_(Manila)" target="_blank" rel="noopener">Natural History</a></h3>
+          <p>The two buildings face each other across Agrifina Circle. Anthropology has the Manunggul Jar and treasure from the San Diego galleon, and Natural History has the Tree of Life atrium. We'll vote on one.</p>
+          <p class="meta"><span class="tag">Museum · Free</span><a href="https://www.google.com/maps/search/?api=1&amp;query=National+Museum+of+Natural+History+Manila" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-food">
+        <p class="when">12:00 pm</p>
+        <div class="what">
+          <h3>Lunch in <a href="https://en.wikipedia.org/wiki/Binondo" target="_blank" rel="noopener">Binondo</a></h3>
+          <figure class="photo"><img src="img/binondo.jpg" alt="A red and gold Chinatown arch in Binondo" width="960" height="723" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Lucky_Chinatown_Arch,_Manila,_Jun_2024.jpg" target="_blank" rel="noopener">Ralff Nestor Nacor</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+          <p>The world's oldest Chinatown, founded in 1594, is 10–15 minutes away by jeep or Grab. We'll have dumplings at <a href="https://www.google.com/maps/search/?api=1&amp;query=Dong+Bei+Dumplings+Binondo" target="_blank" rel="noopener">Dong Bei</a>, fresh lumpia at <a href="https://www.google.com/maps/search/?api=1&amp;query=New+Po+Heng+Lumpia+House+Binondo" target="_blank" rel="noopener">New Po Heng</a>, and hopia from <a href="https://www.google.com/maps/search/?api=1&amp;query=Eng+Bee+Tin+Binondo" target="_blank" rel="noopener">Eng Bee Tin</a> to take home.</p>
+          <p class="meta"><span class="tag">Food · ₱250–400</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Binondo+Manila" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-food">
+        <p class="when">1:15 pm</p>
+        <div class="what">
+          <h3>Coffee on <a href="https://en.wikipedia.org/wiki/Escolta_Street" target="_blank" rel="noopener">Escolta</a></h3>
+          <figure class="photo"><img src="img/escolta.jpg" alt="The Art Deco First United Building on Escolta Street" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:South_fa%C3%A7ade_of_the_First_United_Building_with_Regina_Building_to_the_right.jpg" target="_blank" rel="noopener">Ramon FVelasquez</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption></figure>
+          <p>Next to Binondo is Escolta, Manila's old downtown street of prewar buildings. <a href="https://www.google.com/maps/search/?api=1&amp;query=Escolta+Coffee+Company+Manila" target="_blank" rel="noopener">Escolta Coffee Company</a> and <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Den+Escolta+Manila" target="_blank" rel="noopener">The Den</a> both sit in the 1928 Art Deco <a href="https://en.wikipedia.org/wiki/First_United_Building" target="_blank" rel="noopener">First United Building</a>, which also has small shops and art spaces.</p>
+          <p class="meta"><span class="tag">Café · ₱120–200</span><a href="https://www.google.com/maps/search/?api=1&amp;query=First+United+Building+Escolta+Manila" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-museum">
+        <p class="when">2:15 pm</p>
+        <div class="what">
+          <h3><a href="https://intramuros.gov.ph/" target="_blank" rel="noopener">Intramuros</a></h3>
+          <figure class="photo"><img src="img/fort-santiago.jpg" alt="The carved stone gate of Fort Santiago behind its moat" width="960" height="640" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Fuerte_de_Santiago,_Manila,_Filipinas,_2023-08-26,_DD_29.jpg" target="_blank" rel="noopener">Diego Delso</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+          <p><a href="https://en.wikipedia.org/wiki/Fort_Santiago" target="_blank" rel="noopener">Fort Santiago</a> (₱75, students ₱50) is where Rizal spent his last night. Inside the fort, <a href="https://www.google.com/maps/search/?api=1&amp;query=Papa+Kape+Fort+Santiago" target="_blank" rel="noopener">Papa Kape</a> serves coffee in a 400-year-old water cistern, so try the black gulaman Americano. Then <a href="https://en.wikipedia.org/wiki/San_Agustin_Church_(Manila)" target="_blank" rel="noopener">San Agustin Church</a>, the country's oldest stone church (1607) and a UNESCO World Heritage Site, and <a href="https://en.wikipedia.org/wiki/Casa_Manila" target="_blank" rel="noopener">Casa Manila</a> (₱75), a furnished 19th-century house.</p>
+          <p class="meta"><span class="tag">Museum · ₱75–350</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Fort+Santiago+Intramuros" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+      <li class="k-transit">
+        <p class="when">4:00 pm</p>
+        <div class="what">
+          <h3>Send-off to Bataan</h3>
+          <p>If you're going home to Bataan, LRT-1 from Central Terminal to EDSA station takes about 15 minutes, and Genesis and Bataan Transit run Pasay–Bataan buses (about 3–3½ hours, ₱230–320). Leaving Manila by 4–5 pm gets you home before late evening. Let's check the exact terminal and the last trip the day before.</p>
+          <p class="meta"><span class="tag">Transit · ₱230–320</span></p>
+        </div>
+      </li>
+      <li class="k-museum">
+        <p class="when">5:15 pm</p>
+        <div class="what">
+          <h3>Sunset over Manila Bay</h3>
+          <figure class="photo"><img src="img/manila-bay.jpg" alt="A golden sunset over Manila Bay with boats in the water" width="960" height="640" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Manila_Bay_Sunset_by_Gerald_Mondala.jpg" target="_blank" rel="noopener">GRMondala</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+          <p>Whoever isn't rushing to a bus can come with me to the <a href="https://en.wikipedia.org/wiki/Rizal_Monument" target="_blank" rel="noopener">Rizal Monument</a>, near where Rizal was executed on 30 December 1896, and watch the sun set over the bay at about 5:30. Then it's the bus home from Lawton.</p>
+          <p class="meta"><span class="tag">Sight · Free</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Rizal+Monument+Rizal+Park+Manila" target="_blank" rel="noopener">Map</a></p>
+        </div>
+      </li>
+    </ol>
+    <dl class="costs" aria-label="Estimated cost per person, Tuesday">
+      <div><dt>Transport</dt><dd>₱150–300</dd></div>
+      <div><dt>Entrance</dt><dd>₱75–350</dd></div>
+      <div><dt>Food</dt><dd>₱500–850</dd></div>
+      <div class="total"><dt>Day, each</dt><dd>₱725–1,500</dd></div>
+    </dl>
+    <div class="notes">
+      <aside class="note">
+        <h3>Faster way home</h3>
+        <p>The 1Bataan ferry runs from the CCP Complex in Pasay to Orion in about 1½ hours. In 2025 it cost ₱499 walk-in or ₱249 with an online promo, and the afternoon trip left at 4:30 pm. We'll check the current schedule first.</p>
+      </aside>
+      <aside class="note">
+        <h3>Rizal, start to finish</h3>
+        <p>On Sunday we see the house where Rizal was born. On Tuesday we see the fort where he spent his last night and the park where he died, the day before Rizal Day.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="budget" aria-labelledby="h-budget">
+    <p class="kicker">Per person</p>
+    <h2 id="h-budget">Budget</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Day</th><th scope="col">Transport</th><th scope="col">Entrance</th><th scope="col">Food</th><th scope="col">Total</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Sat 26 · arrival</td><td>–</td><td>–</td><td>₱300–550</td><td>₱300–550</td></tr>
+          <tr><td>Sun 27 · Calamba</td><td>₱200–300</td><td>₱150–450</td><td>₱350–650</td><td>₱700–1,400</td></tr>
+          <tr><td>Mon 28 · Laguna falls</td><td>₱500–750</td><td>₱50–130</td><td>₱350–600</td><td>₱900–1,480</td></tr>
+          <tr><td>Tue 29 · Manila</td><td>₱150–300</td><td>₱75–350</td><td>₱500–850</td><td>₱725–1,500</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td>Trip total</td><td>₱850–1,350</td><td>₱275–930</td><td>₱1,500–2,650</td><td>₱2,625–4,930</td></tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="fine">These are estimates, and holiday rates can run higher. Food includes one café stop a day. Not counted: where we sleep, the Bataan bus each way (₱230–320, plus about ₱50–100 between Pasay and Alabang), pasalubong and tips.</p>
+    <ul class="save">
+      <li><span>Bring your student IDs. Fort Santiago drops from ₱75 to ₱50, and most museums have a student rate.</span></li>
+      <li><span>We pay tricycles per trip, not per head, and agree on the price and the pickup time before we get on.</span></li>
+      <li><span>Let's pack baon and water for Monday. Food near the falls costs more.</span></li>
+      <li><span>At cafés, brewed coffee and one pastry to share keeps it near ₱100–150 each.</span></li>
+      <li><span>A Grab split three ways can cost about the same per person as bus plus jeep on short hops. We'll save it for when we're tired, not the long Laguna rides.</span></li>
+      <li><span>Let's leave at the times shown. Holiday crowds fill the falls and the bus lines by mid-morning.</span></li>
+    </ul>
+  </section>
+
+  <section id="swaps" aria-labelledby="h-swaps">
+    <p class="kicker">If we want to change a day</p>
+    <h2 id="h-swaps">Swap-ins</h2>
+    <div class="swaps">
+      <div class="swap k-nature">
+        <h3>Bunga Twin Falls, Nagcarlan</h3>
+        <p class="meta"><span class="tag">Falls · ₱20–80</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Bunga+Falls+Nagcarlan+Laguna" target="_blank" rel="noopener">Map</a></p>
+        <p>We could trade Monday's lake for a second waterfall. Two falls side by side, a 5–10 minute walk down from the road, and a tricycle from Nagcarlan town is about ₱120 a trip. The trail gets muddy after rain. <a href="https://www.google.com/maps/search/?api=1&amp;query=D+Hidden+Brew+Nagcarlan" target="_blank" rel="noopener">D' Hidden Brew</a> in Nagcarlan is the coffee stop.</p>
+      </div>
+      <div class="swap k-museum">
+        <h3><a href="https://en.wikipedia.org/wiki/Villa_Escudero" target="_blank" rel="noopener">Villa Escudero</a>, near San Pablo</h3>
+        <figure class="photo"><img src="img/villa-escudero.jpg" alt="Water spilling over the low dam at Villa Escudero, where lunch tables sit in the shallows" width="960" height="720" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Don_Placido_Escudero_Dam_-_NHCP.jpg" target="_blank" rel="noopener">National Historical Commission of the Philippines</a>, public domain</figcaption></figure>
+        <p class="meta"><span class="tag">Museum + falls · about ₱1,890 weekday</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Escudero+Plantations+and+Resort" target="_blank" rel="noopener">Map</a></p>
+        <p>The splurge version of Monday. There's a private museum of Filipiniana and religious art, a carabao-cart ride, and a buffet lunch eaten with your feet in the water at the foot of a waterfall. It's on the Lucena bus route (we'd ask the conductor to drop us at the gate), and we'd need to book ahead.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pack" aria-labelledby="h-pack">
+    <p class="kicker">Your ticks are saved on your phone only</p>
+    <h2 id="h-pack">What to bring</h2>
+    <div class="pack-head">
+      <p class="muted" id="packCount" aria-live="polite">0 of 13 packed</p>
+      <button class="btn btn-quiet" id="packReset" type="button">Uncheck all</button>
+    </div>
+    <ul class="pack">
+      <li><input type="checkbox" id="pk-cash"><label for="pk-cash">Cash in ₱20, ₱50 and ₱100 bills</label></li>
+      <li><input type="checkbox" id="pk-id"><label for="pk-id">Student or valid ID for discounts</label></li>
+      <li><input type="checkbox" id="pk-shoes"><label for="pk-shoes">Aqua shoes or sandals with grip</label></li>
+      <li><input type="checkbox" id="pk-swim"><label for="pk-swim">Swimwear or rash guard</label></li>
+      <li><input type="checkbox" id="pk-towel"><label for="pk-towel">Quick-dry towel</label></li>
+      <li><input type="checkbox" id="pk-clothes"><label for="pk-clothes">Change of clothes and a bag for wet ones</label></li>
+      <li><input type="checkbox" id="pk-drybag"><label for="pk-drybag">Dry bag or zip bags for phones</label></li>
+      <li><input type="checkbox" id="pk-jacket"><label for="pk-jacket">Light jacket for cool Laguna mornings</label></li>
+      <li><input type="checkbox" id="pk-sun"><label for="pk-sun">Sunscreen and insect repellent</label></li>
+      <li><input type="checkbox" id="pk-water"><label for="pk-water">Refillable water bottle and snacks</label></li>
+      <li><input type="checkbox" id="pk-power"><label for="pk-power">Power bank and cable</label></li>
+      <li><input type="checkbox" id="pk-rain"><label for="pk-rain">Umbrella or light rain jacket</label></li>
+      <li><input type="checkbox" id="pk-meds"><label for="pk-meds">Basic meds and plasters</label></li>
+    </ul>
+  </section>
+
+  <section id="checks" aria-labelledby="h-checks">
+    <p class="kicker">The week before</p>
+    <h2 id="h-checks">What I'll check before we go</h2>
+    <ol class="checks">
+      <li>The Genesis and Bataan Transit times for Saturday and Tuesday, or the 1Bataan ferry schedule.</li>
+      <li>The <a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener">PAGASA</a> forecast for Laguna on 28 December, which decides whether Monday includes the falls.</li>
+      <li>A Pansol resort with per-person day passes on Sunday 27 December, and its rate.</li>
+      <li>Holiday hours for the cafés, since small cafés often close for a few days around Christmas.</li>
+      <li>Holiday notices from the <a href="https://www.nationalmuseum.gov.ph/" target="_blank" rel="noopener">National Museum</a>, which is free and open daily, 9 am–6 pm.</li>
+      <li>Entrance fees. Fort Santiago and Casa Manila were ₱75 and Taytay Falls ₱50 at last listing, and holiday rates can be higher.</li>
+    </ol>
+  </section>
+
+  <footer class="signoff">
+    <p>Kita-kits on the 26th!</p>
+    <p class="muted">Billie</p>
+  </footer>
+</main>
+
+<script>
+(function () {
+  // Packing checklist, remembered per viewer in this browser only.
+  var KEY = 'lakwatsa-pack-v1';
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('.pack input[type="checkbox"]'));
+  var countEl = document.getElementById('packCount');
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { saved = {}; }
+
+  function updateCount() {
+    var n = boxes.filter(function (b) { return b.checked; }).length;
+    if (countEl) countEl.textContent = n + ' of ' + boxes.length + ' packed';
+  }
+  boxes.forEach(function (b) {
+    if (saved[b.id]) b.checked = true;
+    b.addEventListener('change', function () {
+      saved[b.id] = b.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+      updateCount();
+    });
+  });
+  updateCount();
+
+  var reset = document.getElementById('packReset');
+  if (reset) reset.addEventListener('click', function () {
+    boxes.forEach(function (b) { b.checked = false; });
+    saved = {};
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    updateCount();
+  });
+
+  // Copy the plain-text plan for the group chat.
+  var btn = document.getElementById('copyPlan');
+  var status = document.getElementById('copyStatus');
+  var area = document.getElementById('planText');
+  function showFallback() {
+    area.hidden = false;
+    area.focus();
+    area.select();
+    status.textContent = 'Copy the selected text below.';
+  }
+  if (btn && area && status) btn.addEventListener('click', function () {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(area.value).then(function () {
+          status.textContent = 'Copied. Paste it in our group chat.';
+        }, showFallback);
+      } else {
+        showFallback();
+      }
+    } catch (e) {
+      showFallback();
+    }
+  });
+
+  // Highlight the section in view in the day switcher.
+  var links = Array.prototype.slice.call(document.querySelectorAll('.daynav a'));
+  var strip = document.querySelector('.daynav .chips');
+  if ('IntersectionObserver' in window && links.length) {
+    var byId = {};
+    links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var a = byId[en.target.id];
+        if (!a) return;
+        links.forEach(function (l) { l.removeAttribute('aria-current'); });
+        a.setAttribute('aria-current', 'true');
+        if (strip) strip.scrollLeft = Math.max(0, a.offsetLeft - 16);
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    Object.keys(byId).forEach(function (id) {
+      var s = document.getElementById(id);
+      if (s) io.observe(s);
+    });
+  }
+})();
+</script>
+</body>
+</html>
